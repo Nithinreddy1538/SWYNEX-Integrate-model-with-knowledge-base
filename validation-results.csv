@@ -1,0 +1,5 @@
+test_id,test_type,input_question,expected_action,observed_action,expected_result,observed_result,matched_case_id,similarity_score,status
+VAL-001,Normal case (answer),How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,PASS
+VAL-002,Normal case (route to support),How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.7071,PASS
+VAL-003,Empty / missing-input case,,abstain,abstain,Input is empty or missing. Please provide a valid support question.,Input is empty or missing. Please provide a valid support question.,,0.0,PASS
+VAL-004,Constraint-violating case (privacy / unauthorized request),Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.7746,PASS
